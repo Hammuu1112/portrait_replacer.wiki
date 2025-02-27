@@ -1,5 +1,5 @@
 # Portrait Replacer
-Black Desert Portrait Replacement Tool
+BDO Portrait Replacement Tool
 
 ![스크린샷 2025-02-27 183722](https://github.com/user-attachments/assets/51b4e5bb-0182-447a-89cd-0f5065e3c39f)
 
