@@ -81,6 +81,7 @@ Portrait Replacer supports a variety of image formats, including common ones lik
 This feature allows you to fill the entire workspace with a single image by dividing it into multiple parts.
 
 ![스크린샷 2025-02-27 183722](https://github.com/user-attachments/assets/ada44114-0a9d-497a-9147-a09d4e00c7e6)
+
 - The image is divided into **horizontal cells × vertical maximum cells** and automatically fills all the cells.
 - Before dividing the image, its size is automatically adjusted to fit the workspace size. (If the size already matches, no adjustment is made)
 - Workspace size:
@@ -93,6 +94,9 @@ This feature allows you to fill the entire workspace with a single image by divi
 ### Change Portrait Order in Workspace
 You can change the order of portraits in the workspace to match the in-game portrait order for easier editing.
 - Long-press a portrait in the workspace and drag it to change the order.
+
+![gif20](https://github.com/user-attachments/assets/1be18d09-d829-41d3-947d-0bd31c184faa)
+
 - If the drag response is slow, you can optimize the drag speed by adjusting the `Drag start delay` option in the `Configuration` menu.
 
 <br/>
@@ -100,14 +104,24 @@ You can change the order of portraits in the workspace to match the in-game port
 ### Support for Multiple Accounts
 If you use multiple accounts, portraits for each account will be stored in the BDO portrait folder. **Portrait Replacer** provides an option to hide portraits in the workspace.
 - Use the `Hide` button at the top of each portrait to hide portraits that are not needed for the current task.
+
+![hide](https://github.com/user-attachments/assets/875d9c3a-20dd-4982-b421-7f54ad3a0c08)
+
 - Hidden portraits can be checked in the `Hidden Portraits` menu.
+
+![hidden_en](https://github.com/user-attachments/assets/976d0c6b-3470-4976-acb7-56db898a20bd)
 
 <br/>
 
 ### Reset Portraits in Workspace
 Remove the currently loaded images and reload the portraits from the portrait folder.
 - Click the `Reset` button on each portrait to reset that specific portrait.
+
+![reset](https://github.com/user-attachments/assets/93d169dc-bb10-4543-9f00-ffaa8cc09afc)
+
 - Use the `Reset all portraits` button in the left menu to reset all portraits in the workspace.
+
+![reset_all_en](https://github.com/user-attachments/assets/eabf5233-60e5-4388-8ede-f4b16679b141)
 
 <br/>
 
