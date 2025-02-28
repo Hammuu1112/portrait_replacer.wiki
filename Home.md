@@ -7,6 +7,14 @@ BDO Portrait Replacement Tool
 <em>Customize your character selection screen in style!</em>
 </p>
 
+## Documents
+You can see more information in Documents.
+
+- 한국어: https://github.com/Hammuu1112/portrait_replacer/wiki/한국어
+- English: https://github.com/Hammuu1112/portrait_replacer/wiki/English
+
+<br/>
+
 ## Quick Start
 ### 1. Download
 Download the latest version of `PortraitReplacer.zip` from the [Releases](https://github.com/Hammuu1112/portrait_replacer/releases/latest). After downloading, extract the files and run `PortraitReplacer.exe`.
@@ -44,14 +52,6 @@ Click on each portrait to choose the image to replace it with, or use the `Fill 
 Click the `Save` button at the bottom left to save the changes.
 
 > Portrait Replacer does not have a built-in backup feature for existing portraits, so it’s recommended to back up the `FaceTexture` folder before starting.
-
-<br/>
-
-## Documents
-You can see more information in Documents.
-
-- 한국어: https://github.com/Hammuu1112/portrait_replacer/wiki/한국어
-- English: https://github.com/Hammuu1112/portrait_replacer/wiki/English
 
 <br/>
 
