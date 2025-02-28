@@ -66,14 +66,18 @@ Portrait Replacer supports a variety of image formats, including common ones lik
 
 <br/>
 
-### Automatic Image Size Adjustment
-**Portrait Replacer** automatically adjusts the size of the image according to its aspect ratio.
-- As long as the aspect ratio is correct, there’s no need to worry about the image size. However, if the aspect ratio of the image differs from the BDO portrait ratio, the image may become distorted.
+### Automatic Image Resizing
+**Portrait Replacer** automatically resizes images to match the BDO portrait aspect ratio.
 
+- You can set the width in the `Image Width` field under the `Configuration` menu.
+- The default value for `Image Width` is **624px**.
+- Changing the width setting will only apply to **newly loaded images**. Already loaded images will not reflect the changes, so it's recommended to reload them after resetting the settings.
+- The image height is calculated as `804 ÷ 624 × width (px)`.
+- If the aspect ratio of the original image differs from the BDO portrait ratio, the image may appear distorted.
 ![스크린샷 2025-02-27 190407](https://github.com/user-attachments/assets/2ea1dfd1-8d99-43c4-b97a-591713293bfd)
+- The resizing process uses the **Bicubic** interpolation method. **Bicubic** interpolation maintains image quality as much as possible, but the process may be slower compared to other methods.
 
-- If the image size does not match the BDO portrait size, **Bicubic** interpolation is used to automatically adjust the size. This method is slower but maintains high-quality results.
-> The default Black Desert portrait size is 624px in width and 804px in height.
+> The default size for BDO portraits is **624px width and 804px height**.
 
 <br/>
 
